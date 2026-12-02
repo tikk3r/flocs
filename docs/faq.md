@@ -84,3 +84,6 @@ apptainer shell \
 --env XDG_RUNTIME_DIR=/run/user/$(id -u) \
 flocs_v6.2.3_sandybridge_sandybridge.sif
 ```
+
+## Tools like breizorro aren't found
+This is likely caused by using SingularityCE. UV installs tools under `/root/.local/bin` in the container. This becomes an issue because "SingularityCE applies a different, restricted root search path for locating executables inside the container. By default this excludes searching the environment $PATH when running as the host root user." (thanks Claude). The solution would be to switch to Apptainer instead.
