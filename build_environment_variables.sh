@@ -1,9 +1,9 @@
-export FLOCS_VERSION="7.0.0"
+export FLOCS_VERSION="7.0.1"
 export AOCL_VERSION=5.1.0
 export AOFLAGGER_VERSION=654fa747
 export CASACORE_VERSION=v3.8.2
 export DDFPIPELINE_VERSION=35bd158
-export DP3_VERSION=ee0624f1
+export DP3_VERSION=463112ca
 export EVERYBEAM_VERSION=ea7d3776
 export HDF5_VERSION=1.14.5
 export IDG_VERSION=77090676
@@ -12,7 +12,7 @@ export OPENBLAS_VERSION=v0.3.34
 export PYBDSF_VERSION=ee27009
 export PYTHON_CASACORE_VERSION=3.6.1
 export RAPTHOR_VERSION=9ee2eb81
-export WSCLEAN_VERSION=fad83f66
+export WSCLEAN_VERSION=a0c2259d
 
 # Expert settings below. Generally these won't have to be touched.
 # General environment settings.
