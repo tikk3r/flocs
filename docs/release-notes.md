@@ -13,6 +13,13 @@ nav_order: 5
 1. TOC
 {:toc}
 
+## v7.0.1
+**Fixes**
+- Update DP3 to 463112ca
+
+**Updates**
+- Update WSClean to a0c2259d
+
 ## v7.0.0
 
 Update base container to Fedora 44.
