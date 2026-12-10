@@ -14,7 +14,7 @@ This page documents my [LOFAR containers], very creatively named "Frits' LoFAR C
 # Previous containers
 
 ## Version 7.X
-[Download v7.0.0 (Intel Haswell)](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v7.0.0_haswell_haswell.sif){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+v7.0.0 (Intel Haswell) -- revoked due to bug in DP3 predict.
 
 ## Version 6.X
 [Download v6.2.3 (Intel Sandy Bridge)](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.2.3_sandybridge_sandybridge.sif){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
