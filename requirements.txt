@@ -98,6 +98,7 @@ pyasn1
 pyasn1-modules
 pybind11
 pyephem
+pyflakes
 pylru
 pymultinest
 pymysql
