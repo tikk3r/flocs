@@ -45,7 +45,6 @@ funcsigs
 future
 git+https://github.com/LOFAR-VLBI/astroNNomy.git
 git+https://github.com/jurjen93/lofar_helpers.git
-git+https://github.com/jurjen93/lofar_helpers@inference_script#subdirectory=neural_networks
 git+https://github.com/jurjen93/sidereal_visibility_avg
 git+https://github.com/ratt-ru/kittens.git
 git+https://github.com/tikk3r/EveryStamp.git
