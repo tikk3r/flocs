@@ -64,11 +64,13 @@ kitchen
 kiwisolver
 legacystamps
 linecache2
+line_profiler
 loess
 lofar-h5plot
 lsmtool
 markupsafe
 matplotlib>3.9.0
+memray
 mimeparse
 mock
 mocpy
@@ -92,6 +94,7 @@ psycopg2-binary
 ptyprocess
 py
 py-cpuinfo
+py-spy
 pyFFTW
 pyasn1
 pyasn1-modules
